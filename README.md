@@ -1,2 +1,2 @@
 # laymouna-ai-trading
-entreprise ai trading platform
+Enterprise AI trading platform
